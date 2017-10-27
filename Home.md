@@ -1,3 +1,3 @@
 Welcome to the rise wiki!
 
-- [Interpolation](#interpolation)
+- [Interpolation](/interpolation)
