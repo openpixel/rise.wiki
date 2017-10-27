@@ -7,8 +7,6 @@ The rise interpolation syntax is based on [hashicorp/hil](https://github.com/has
 
 env will return the value of an environment variable
 
-#### Example
-
 ```
 export Foo=Bar
 ${env("Foo")}
@@ -20,8 +18,6 @@ Bar
 ### upper
 
 upper will convert the supplied string argument to be all uppercase
-
-#### Example
 
 ```
 ${upper("foo")}
