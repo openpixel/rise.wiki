@@ -3,7 +3,7 @@ The rise interpolation syntax is based on [hashicorp/hil](https://github.com/has
 
 ## Generic Interpolation
 
-### env
+### env(string)
 
 env will return the value of an environment variable
 
