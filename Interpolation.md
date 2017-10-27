@@ -23,3 +23,12 @@ upper will convert the supplied string argument to be all uppercase
 ${upper("foo")}
 FOO
 ```
+
+### lower(string)
+
+lower will convert the supplied string argument to be all lowercase
+
+```
+${lower("FOO")}
+foo
+```
