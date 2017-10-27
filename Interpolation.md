@@ -15,7 +15,7 @@ Bar
 
 ## String Interpolation
 
-### upper
+### upper(string)
 
 upper will convert the supplied string argument to be all uppercase
 
