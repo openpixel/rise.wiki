@@ -53,7 +53,7 @@ Foo,Bar
 
 ## List Interpolation
 
-### list(...items)
+### list(items, ...)
 
 - items: 0 or many arguments of any type
 
@@ -62,4 +62,18 @@ translates the provided items into a list
 ```
 ${list("Foo", "Bar")}
 [Foo, Bar]
+```
+
+## Map Interpolation
+
+### map(key, value, ...)
+
+- key: _string_
+- value: any type
+
+translates the provided key/values into a map. There must be even amount of arguments, and every key argument must be a string.
+
+```
+${map("foo", "bar")}
+{"foo": "bar"}
 ```
