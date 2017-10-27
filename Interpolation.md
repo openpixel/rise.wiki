@@ -15,7 +15,9 @@ Bar
 
 ## String Interpolation
 
-### upper(string)
+### upper(value)
+
+- value: _string_
 
 upper will convert the supplied string argument to be all uppercase
 
@@ -24,11 +26,38 @@ ${upper("foo")}
 FOO
 ```
 
-### lower(string)
+### lower(value)
+
+- value: _string_
 
 lower will convert the supplied string argument to be all lowercase
 
 ```
 ${lower("FOO")}
 foo
+```
+
+### join(sep, items)
+
+- sep: _string_
+- items: _list_ of type _string_
+
+join will each value in `items` with the value `sep`
+
+```
+${join(",", "${list("Foo", "Bar")}")}
+Foo,Bar
+```
+
+## List Interpolation
+
+### list(...items)
+
+- items: 0 or many arguments of any type
+
+translates the provided items into a list
+
+```
+${list("Foo", "Bar")}
+[Foo, Bar]
 ```
