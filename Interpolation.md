@@ -77,3 +77,15 @@ translates the provided key/values into a map. There must be even amount of argu
 ${map("foo", "bar")}
 {"foo": "bar"}
 ```
+
+### has(map, key)
+
+- map: _map_
+- key: _string_
+
+returns if the provided key exists in map.
+
+```
+${has("${map("foo", "bar")}", "foo")
+true
+```
