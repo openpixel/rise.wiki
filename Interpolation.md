@@ -10,5 +10,20 @@ env will return the value of an environment variable
 #### Example
 
 ```
+export Foo=Bar
 ${env("Foo")}
+Bar
+```
+
+## String Interpolation
+
+### upper
+
+upper will convert the supplied string argument to be all uppercase
+
+#### Example
+
+```
+${upper("foo")}
+FOO
 ```
