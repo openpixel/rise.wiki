@@ -51,6 +51,21 @@ ${join(",", "${list("Foo", "Bar")}")}
 Foo,Bar
 ```
 
+### replace(original, old, new, count)
+
+- original: _string_
+- old: _string_
+- new: _string_
+- count: _int_
+
+replace will replace `count` occurrences of `old` with `new` in `original`.
+If `count` is -1, it will replace all occurrences.
+
+```
+${replace("!!!hello!!!", "!", "", -1)}
+hello
+```
+
 ## List Interpolation
 
 ### list(items, ...)
