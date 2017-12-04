@@ -66,6 +66,18 @@ ${replace("!!!hello!!!", "!", "", -1)}
 hello
 ```
 
+### split(s, sep)
+
+- s: _string_ the string to perform splitting on
+- sep: _string_ the separator that represents the character to split on
+
+split `s` into substrings separated by a `sep`.
+
+```
+${split("foo,bar", ",")}
+[foo, bar]
+```
+
 ## List Interpolation
 
 ### list(items, ...)
@@ -77,6 +89,18 @@ translates the provided items into a list
 ```
 ${list("Foo", "Bar")}
 [Foo, Bar]
+```
+
+### concat(list, otherlists, ...)
+
+- list1: _list_ the first list to concat
+- otherlists: _list_ 0 or many other lists to concat
+
+combines multiple lists into a single list
+
+```
+${concat("${list("foo", "bar")}", "${list("flip", "flop")}")}
+[foo, bar, flip, flop]
 ```
 
 ## Map Interpolation
