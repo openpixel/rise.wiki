@@ -128,3 +128,27 @@ returns if the provided key exists in map.
 ${has("${map("foo", "bar")}", "foo")
 true
 ```
+
+## Math Interpolation
+
+### max(numbers, ...)
+
+- numbers: 0 or many floats to find the max from
+
+will find the largest number in the provided list
+
+```
+${max(3, 40, 2)}
+40
+```
+
+### min(numbers, ...)
+
+- numbers: 0 or many floats to find the min from
+
+will find the smallest number in the provided list
+
+```
+${min(3, 40, 2)}
+2
+```
